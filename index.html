@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRACTORA — O Futuro da Agricultura</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Barlow+Condensed:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-logo">TRACT<span>O</span>RA</div>
+  <div class="loader-bar"><div class="loader-progress" id="loader-progress"></div></div>
+</div>
+
+<!-- Custom Cursor -->
+<div id="cursor">
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+</div>
+
+<!-- Nav -->
+<nav id="nav">
+  <a href="#" class="nav-logo">TRACT<span>O</span>RA</a>
+  <ul class="nav-links">
+    <li><a href="#precision">Tecnologia</a></li>
+    <li><a href="#performance">Performance</a></li>
+    <li><a href="#spotlight">Modelos</a></li>
+    <li><a href="#customization">Configurar</a></li>
+    <li><a href="#gallery">Galeria</a></li>
+  </ul>
+  <button class="nav-cta">Solicitar Orçamento</button>
+</nav>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="hero-video-wrap">
+    <div class="hero-bg" id="hero-bg"></div>
+    <svg class="hero-tractor-silhouette" viewBox="0 0 340 200" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:none">
+      <!-- Large rear wheel -->
+      <circle cx="110" cy="140" r="58" stroke="rgba(46,204,113,0.2)" stroke-width="3" fill="rgba(0,0,0,0.3)"/>
+      <circle cx="110" cy="140" r="48" stroke="rgba(46,204,113,0.15)" stroke-width="2" fill="none"/>
+      <circle cx="110" cy="140" r="8" fill="rgba(46,204,113,0.3)"/>
+      <!-- Spokes -->
+      <line x1="110" y1="92" x2="110" y2="188" stroke="rgba(46,204,113,0.12)" stroke-width="2"/>
+      <line x1="62" y1="140" x2="158" y2="140" stroke="rgba(46,204,113,0.12)" stroke-width="2"/>
+      <line x1="76" y1="106" x2="144" y2="174" stroke="rgba(46,204,113,0.08)" stroke-width="1.5"/>
+      <line x1="144" y1="106" x2="76" y2="174" stroke="rgba(46,204,113,0.08)" stroke-width="1.5"/>
+      <!-- Small front wheel -->
+      <circle cx="265" cy="155" r="35" stroke="rgba(46,204,113,0.18)" stroke-width="2.5" fill="rgba(0,0,0,0.3)"/>
+      <circle cx="265" cy="155" r="6" fill="rgba(46,204,113,0.25)"/>
+      <!-- Body -->
+      <rect x="130" y="95" width="120" height="65" rx="3" fill="rgba(20,50,30,0.6)" stroke="rgba(46,204,113,0.15)" stroke-width="1.5"/>
+      <!-- Hood -->
+      <path d="M170 95 L170 70 L240 70 L255 95Z" fill="rgba(15,40,22,0.7)" stroke="rgba(46,204,113,0.15)" stroke-width="1.5"/>
+      <!-- Cab -->
+      <rect x="130" y="55" width="80" height="42" rx="2" fill="rgba(10,30,18,0.75)" stroke="rgba(46,204,113,0.2)" stroke-width="1.5"/>
+      <!-- Cab window -->
+      <rect x="138" y="62" width="64" height="28" rx="1" fill="rgba(46,204,113,0.06)" stroke="rgba(46,204,113,0.12)" stroke-width="1"/>
+      <!-- Exhaust -->
+      <rect x="228" y="48" width="8" height="24" rx="2" fill="rgba(46,204,113,0.2)"/>
+      <!-- Axle connector -->
+      <line x1="168" y1="155" x2="230" y2="155" stroke="rgba(46,204,113,0.15)" stroke-width="3"/>
+      <!-- Glow under -->
+      <ellipse cx="185" cy="195" rx="120" ry="6" fill="rgba(46,204,113,0.06)"/>
+    </svg>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow" id="hero-eyebrow">Engenharia de precisão — geração 2025</div>
+    <h1 class="hero-title" id="hero-title">
+      O FUTURO DA<br><span class="accent">AGRICULTURA</span><br>COMEÇA AGORA
+    </h1>
+    <p class="hero-subtitle" id="hero-subtitle">
+      Potência inteligente para quem produz em grande escala.
+    </p>
+    <div class="hero-btns" id="hero-btns">
+      <button class="btn-primary">Explorar Modelos</button>
+      <button class="btn-secondary">Solicitar Demonstração</button>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    <span>Rolar</span>
+  </div>
+</section>
+
+<!-- ── PRECISION TECH ── -->
+<section id="precision">
+  <div class="precision-intro">
+    <span class="section-label reveal">Tecnologia de Precisão</span>
+    <span class="sep"></span>
+    <h2 class="reveal">INTELIGÊNCIA<br>EM CADA HECTARE</h2>
+    <p class="reveal">Sistemas avançados que transformam cada operação em dados, decisões e resultados concretos no campo.</p>
+  </div>
+
+  <!-- Large tractor visualization -->
+  <div class="precision-showcase reveal-scale" style="background:#050505;">
+    <div class="tractor-glow"></div>
+    <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff?w=1600&q=85&fit=crop" 
+         alt="Trator de precisão" 
+         style="width:100%;height:100%;object-fit:cover;object-position:center;opacity:0.88;"/>
+    <svg viewBox="0 0 900 500" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:none;width:85%;max-width:900px;height:auto;">
+      <!-- Ground/shadow -->
+      <ellipse cx="450" cy="470" rx="380" ry="18" fill="rgba(46,204,113,0.04)"/>
+      <!-- Large rear wheel -->
+      <circle cx="240" cy="340" r="148" fill="rgba(5,5,5,0.8)" stroke="rgba(46,204,113,0.18)" stroke-width="4"/>
+      <circle cx="240" cy="340" r="120" fill="none" stroke="rgba(46,204,113,0.1)" stroke-width="3"/>
+      <circle cx="240" cy="340" r="30" fill="rgba(46,204,113,0.1)" stroke="rgba(46,204,113,0.35)" stroke-width="2.5"/>
+      <!-- Spokes -->
+      <line x1="240" y1="192" x2="240" y2="488" stroke="rgba(46,204,113,0.12)" stroke-width="3"/>
+      <line x1="92" y1="340" x2="388" y2="340" stroke="rgba(46,204,113,0.12)" stroke-width="3"/>
+      <line x1="135" y1="235" x2="345" y2="445" stroke="rgba(46,204,113,0.08)" stroke-width="2"/>
+      <line x1="345" y1="235" x2="135" y2="445" stroke="rgba(46,204,113,0.08)" stroke-width="2"/>
+      <line x1="148" y1="288" x2="332" y2="392" stroke="rgba(46,204,113,0.06)" stroke-width="1.5"/>
+      <line x1="192" y1="200" x2="288" y2="480" stroke="rgba(46,204,113,0.06)" stroke-width="1.5"/>
+      <!-- Tractor body -->
+      <rect x="320" y="230" width="310" height="160" rx="6" fill="rgba(10,25,16,0.9)" stroke="rgba(46,204,113,0.2)" stroke-width="2"/>
+      <!-- Hood -->
+      <path d="M420 230 L420 165 L610 165 L640 230Z" fill="rgba(8,20,13,0.95)" stroke="rgba(46,204,113,0.2)" stroke-width="2"/>
+      <!-- Hood details -->
+      <line x1="440" y1="165" x2="440" y2="230" stroke="rgba(46,204,113,0.08)" stroke-width="1"/>
+      <line x1="480" y1="165" x2="480" y2="230" stroke="rgba(46,204,113,0.06)" stroke-width="1"/>
+      <line x1="520" y1="165" x2="520" y2="230" stroke="rgba(46,204,113,0.06)" stroke-width="1"/>
+      <line x1="560" y1="165" x2="560" y2="230" stroke="rgba(46,204,113,0.06)" stroke-width="1"/>
+      <line x1="600" y1="165" x2="600" y2="230" stroke="rgba(46,204,113,0.06)" stroke-width="1"/>
+      <!-- Cab -->
+      <rect x="320" y="130" width="188" height="102" rx="5" fill="rgba(6,15,10,0.97)" stroke="rgba(46,204,113,0.25)" stroke-width="2"/>
+      <!-- Cab glass -->
+      <rect x="334" y="144" width="160" height="72" rx="3" fill="rgba(46,204,113,0.05)" stroke="rgba(46,204,113,0.15)" stroke-width="1.5"/>
+      <!-- Window reflections -->
+      <line x1="340" y1="144" x2="355" y2="216" stroke="rgba(255,255,255,0.04)" stroke-width="8"/>
+      <!-- Exhaust stack -->
+      <rect x="590" y="105" width="18" height="62" rx="4" fill="rgba(20,20,20,0.9)" stroke="rgba(46,204,113,0.3)" stroke-width="1.5"/>
+      <!-- Exhaust smoke/glow -->
+      <circle cx="599" cy="100" r="10" fill="rgba(46,204,113,0.06)"/>
+      <circle cx="599" cy="88" r="7" fill="rgba(46,204,113,0.04)"/>
+      <!-- Small front wheel -->
+      <circle cx="690" cy="370" r="88" fill="rgba(5,5,5,0.85)" stroke="rgba(46,204,113,0.15)" stroke-width="3"/>
+      <circle cx="690" cy="370" r="20" fill="rgba(46,204,113,0.08)" stroke="rgba(46,204,113,0.3)" stroke-width="2"/>
+      <!-- Axle -->
+      <line x1="390" y1="370" x2="602" y2="370" stroke="rgba(46,204,113,0.12)" stroke-width="6" stroke-linecap="round"/>
+      <!-- Steps -->
+      <rect x="308" y="340" width="18" height="12" rx="2" fill="rgba(46,204,113,0.15)"/>
+      <rect x="308" y="360" width="18" height="12" rx="2" fill="rgba(46,204,113,0.1)"/>
+      <!-- Lights -->
+      <circle cx="640" cy="190" r="10" fill="rgba(255,220,80,0.15)" stroke="rgba(255,220,80,0.4)" stroke-width="1.5"/>
+      <circle cx="640" cy="190" r="5" fill="rgba(255,220,80,0.3)"/>
+      <!-- Tech indicators -->
+      <circle cx="355" cy="162" r="4" fill="rgba(46,204,113,0.6)"/>
+      <circle cx="372" cy="162" r="4" fill="rgba(46,204,113,0.3)"/>
+      <circle cx="389" cy="162" r="4" fill="rgba(46,204,113,0.15)"/>
+      <!-- Antenna/GPS -->
+      <line x1="400" y1="130" x2="400" y2="100" stroke="rgba(46,204,113,0.4)" stroke-width="1.5"/>
+      <circle cx="400" cy="96" r="4" fill="rgba(46,204,113,0.5)"/>
+    </svg>
+  </div>
+
+  <div class="precision-cards">
+    <div class="precision-card reveal">
+      <svg class="card-icon" viewBox="0 0 44 44" fill="none">
+        <circle cx="22" cy="22" r="8" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="22" cy="22" r="15" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/>
+        <line x1="22" y1="4" x2="22" y2="10" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="22" y1="34" x2="22" y2="40" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="4" y1="22" x2="10" y2="22" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="34" y1="22" x2="40" y2="22" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+      <h3>Navegação Inteligente</h3>
+      <p>Precisão centimétrica via GPS RTK. Piloto automático com correção em tempo real para linhas de plantio perfeitas a cada passagem.</p>
+    </div>
+    <div class="precision-card reveal" style="transition-delay:.1s">
+      <svg class="card-icon" viewBox="0 0 44 44" fill="none">
+        <rect x="8" y="12" width="28" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M14 28 L14 18 L18 22 L22 16 L26 24 L30 20 L30 28" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <circle cx="36" cy="10" r="5" fill="currentColor" opacity=".4"/>
+      </svg>
+      <h3>Telemetria em Tempo Real</h3>
+      <p>Monitoramento completo da operação. Dados de motor, consumo, produtividade e estado mecânico diretamente no seu smartphone.</p>
+    </div>
+    <div class="precision-card reveal" style="transition-delay:.2s">
+      <svg class="card-icon" viewBox="0 0 44 44" fill="none">
+        <rect x="6" y="18" width="14" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/>
+        <rect x="24" y="10" width="14" height="26" rx="3" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M20 28 L24 28" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 2"/>
+        <circle cx="13" cy="14" r="3" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="31" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+      <h3>Agricultura Conectada</h3>
+      <p>Integração total entre máquina e produtor. Plataforma cloud com histórico de operações, análise preditiva e manutenção preventiva.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── PERFORMANCE ── -->
+<section id="performance">
+  <span class="section-label reveal">Especificações</span>
+  <h2 class="reveal">Potência que transforma<br>produtividade em<br><em>resultado.</em></h2>
+  <div class="perf-grid">
+    <div class="perf-card reveal">
+      <span class="perf-num" data-count="350"><span class="perf-unit">CV</span></span>
+      <h4>Potência Máxima</h4>
+      <p>Motor Stage V com injeção direta de alta pressão e turbo variável.</p>
+    </div>
+    <div class="perf-card reveal" style="transition-delay:.08s">
+      <span class="perf-num" data-count="1850">Nm</span>
+      <h4>Torque Elevado</h4>
+      <p>Torque máximo disponível mesmo em baixas rotações para trabalho pesado.</p>
+    </div>
+    <div class="perf-card reveal" style="transition-delay:.16s">
+      <span class="perf-num" data-count="18"><span class="perf-unit">%</span></span>
+      <h4>Economia de Combustível</h4>
+      <p>Sistema de gerenciamento inteligente que reduz consumo sem perder eficiência.</p>
+    </div>
+    <div class="perf-card reveal" style="transition-delay:.24s">
+      <span class="perf-num" data-count="4">×4</span>
+      <h4>Tração Inteligente</h4>
+      <p>Distribuição automática de torque entre eixos conforme condição do solo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── SPOTLIGHT / REVEAL ── -->
+<section id="spotlight">
+  <div class="spotlight-header">
+    <span class="section-label reveal">Apresentando o Trator</span>
+    <h2 class="reveal">VEJA ALÉM<br>DA SUPERFÍCIE</h2>
+    <p class="reveal" style="font-size:16px;font-weight:300;color:rgba(255,255,255,.5);max-width:440px;margin-top:16px;line-height:1.8;">
+      Mova o cursor sobre a imagem para revelar a engenharia por trás da máquina.
+    </p>
+  </div>
+  <div class="spotlight-container" id="spotlight-container">
+    <!-- Base: Normal tractor photo -->
+    <div class="spotlight-base" style="background:#050505;">
+      <img src="img/tractor2.png" 
+           alt="Trator TRACTORA" 
+           style="width:100%;height:100%;object-fit:cover;object-position:center;opacity:0.92;"/>
+      
+    </div>
+
+    <!-- Reveal: Tech highlight version -->
+    <div class="spotlight-reveal" id="spotlight-reveal" style="background:#050505;">
+      <img src="img/tractor1.png" 
+           alt="Trator TRACTORA tecnologia" 
+           style="width:100%;height:100%;object-fit:cover;object-position:center;opacity:0.92;"/>
+      
+    </div>
+
+    <div class="spotlight-hint" id="spotlight-hint">Mova o cursor para revelar</div>
+  </div>
+</section>
+
+<!-- ── STATS ── -->
+<section id="stats">
+  <div class="stats-grid">
+    <div class="stat-item reveal">
+      <span class="stat-number"><span class="counter" data-target="350">350</span> <span class="stat-green">CV</span></span>
+      <span class="stat-label">Potência máxima</span>
+    </div>
+    <div class="stat-item reveal" style="transition-delay:.1s">
+      <span class="stat-number"><span class="counter" data-target="25">25</span><span class="stat-green">%</span></span>
+      <span class="stat-label">Mais eficiência operacional</span>
+    </div>
+    <div class="stat-item reveal" style="transition-delay:.2s">
+      <span class="stat-number"><span class="counter" data-target="98">98</span><span class="stat-green">%</span></span>
+      <span class="stat-label">Disponibilidade operacional</span>
+    </div>
+    <div class="stat-item reveal" style="transition-delay:.3s">
+      <span class="stat-number"><span class="counter" data-target="1200">1200</span></span>
+      <span class="stat-label">Hectares por ciclo</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── CUSTOMIZATION ── -->
+<section id="customization">
+  <div class="custom-layout">
+    <div class="custom-left">
+      <span class="section-label reveal-left">Configuração</span>
+      <h2 class="reveal-left">CONFIGURE<br>O SEU<br><span style="color:var(--green)">TRATOR.</span></h2>
+      <p class="reveal-left">Cada operação é única. Escolha os componentes ideais para maximizar a performance na sua lavoura.</p>
+      <div class="config-chips reveal-left">
+        <button class="chip active">Pneus</button>
+        <button class="chip">Cabine</button>
+        <button class="chip">Sistema GPS</button>
+        <button class="chip">Implementos</button>
+        <button class="chip">Motor</button>
+        <button class="chip">Hidráulico</button>
+      </div>
+    </div>
+    <div class="custom-right reveal-right">
+      <div class="config-display">
+        <div class="config-option active" data-config="pneu-radial">
+          <svg class="config-icon" viewBox="0 0 40 40" fill="none">
+            <circle cx="20" cy="20" r="14" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="20" y1="6" x2="20" y2="14" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="20" y1="26" x2="20" y2="34" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <div class="config-info">
+            <h4>Pneu Radial R1W</h4>
+            <p>Alta flotação em solos úmidos. 710/70R42</p>
+          </div>
+          <div class="config-check"></div>
+        </div>
+        <div class="config-option" data-config="cabine-premium">
+          <svg class="config-icon" viewBox="0 0 40 40" fill="none">
+            <rect x="8" y="14" width="24" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="12" y="18" width="16" height="9" rx="1" stroke="currentColor" stroke-width="1"/>
+            <line x1="20" y1="14" x2="20" y2="8" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="20" cy="6" r="2" fill="currentColor" opacity=".6"/>
+          </svg>
+          <div class="config-info">
+            <h4>Cabine CommandView™</h4>
+            <p>Visibilidade 360°, ar condicionado dual zone</p>
+          </div>
+          <div class="config-check"></div>
+        </div>
+        <div class="config-option" data-config="gps-rtk">
+          <svg class="config-icon" viewBox="0 0 40 40" fill="none">
+            <circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1" stroke-dasharray="3 2"/>
+            <line x1="20" y1="4" x2="20" y2="8" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="20" y1="32" x2="20" y2="36" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="4" y1="20" x2="8" y2="20" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="32" y1="20" x2="36" y2="20" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <div class="config-info">
+            <h4>GPS RTK StarFire™ 7000</h4>
+            <p>Precisão de 2,5 cm. Cobertura global</p>
+          </div>
+          <div class="config-check"></div>
+        </div>
+        <div class="config-option" data-config="implemento">
+          <svg class="config-icon" viewBox="0 0 40 40" fill="none">
+            <path d="M8 20 L18 12 L28 20 L18 28Z" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="28" y1="20" x2="36" y2="20" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="18" y1="8" x2="18" y2="4" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="18" cy="20" r="2" fill="currentColor" opacity=".5"/>
+          </svg>
+          <div class="config-info">
+            <h4>Implemento Plantadeira 24L</h4>
+            <p>Plantio de precisão com dosagem variável</p>
+          </div>
+          <div class="config-check"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── GALLERY ── -->
+<section id="gallery">
+  <div class="gallery-header">
+    <span class="section-label reveal">Galeria</span>
+    <h2 class="reveal">EM TODO<br>TERRENO.</h2>
+  </div>
+  <div class="gallery-track-wrap">
+    <div class="gallery-track" id="gallery-track">
+      <div class="gallery-item">
+        <div class="gallery-item-bg scene-dawn" style="background-image:url('https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&q=80&fit=crop');background-size:cover;background-position:center;">
+          <!-- Field rows illustration -->
+          <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:.25" viewBox="0 0 560 360"><pattern id="rows" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse"><line x1="10" y1="0" x2="10" y2="20" stroke="#2ecc71" stroke-width="0.5"/></pattern><rect fill="url(#rows)" x="0" y="160" width="560" height="200"/></svg>
+        </div>
+        <span class="gallery-item-label">Nascer do Sol</span>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item-bg scene-harvest" style="background-image:url('https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80&fit=crop');background-size:cover;background-position:center;"></div>
+        <span class="gallery-item-label">Colheita</span>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item-bg scene-planting" style="background-image:url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80&fit=crop');background-size:cover;background-position:center;"></div>
+        <span class="gallery-item-label">Plantio</span>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item-bg scene-night" style="background-image:url('https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800&q=80&fit=crop');background-size:cover;background-position:center;filter:brightness(0.6);">
+          <!-- Stars -->
+          <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:.6" viewBox="0 0 560 360"><g fill="rgba(255,255,255,0.6)"><circle cx="45" cy="30" r="1"/><circle cx="120" cy="55" r="1.2"/><circle cx="200" cy="20" r="0.8"/><circle cx="300" cy="40" r="1"/><circle cx="420" cy="25" r="1.2"/><circle cx="500" cy="60" r="0.8"/><circle cx="80" cy="90" r="0.8"/><circle cx="350" cy="75" r="1"/></g></svg>
+        </div>
+        <span class="gallery-item-label">Operação Noturna</span>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item-bg scene-aerial" style="background-image:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80&fit=crop');background-size:cover;background-position:center;"></div>
+        <span class="gallery-item-label">Vista Aérea</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA FINAL ── -->
+<section id="cta-final">
+  <div class="cta-bg"></div>
+  <div class="cta-grid-lines"></div>
+  <div class="content">
+    <span class="section-label reveal" style="margin-bottom:32px;">Próximo Passo</span>
+    <h2 class="reveal">Pronto para elevar<br><em>sua produtividade?</em></h2>
+    <p class="reveal">Fale com um especialista e descubra como a TRACTORA pode transformar a eficiência da sua operação.</p>
+    <div class="btns reveal">
+      <button class="btn-primary" style="padding:18px 52px;font-size:14px;">Solicitar Orçamento</button>
+      <button class="btn-secondary" style="padding:18px 52px;font-size:14px;">Falar com Especialista</button>
+    </div>
+    <div class="chrome-badge reveal" style="margin-top:56px;">Distribuidor Autorizado em Todo o Brasil</div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="footer-logo">TRACT<span>O</span>RA</a>
+      <p>Engenharia de precisão para uma agricultura mais inteligente e sustentável. O futuro da lavoura começa aqui.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Modelos</h4>
+      <ul>
+        <li><a href="#">X7 Pro Series</a></li>
+        <li><a href="#">X5 Series</a></li>
+        <li><a href="#">R9 Heavy</a></li>
+        <li><a href="#">Compacto C3</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Tecnologia</h4>
+      <ul>
+        <li><a href="#">GPS RTK</a></li>
+        <li><a href="#">Telemetria</a></li>
+        <li><a href="#">Piloto Automático</a></li>
+        <li><a href="#">App TRACTORA</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="#">Sobre</a></li>
+        <li><a href="#">Catálogo</a></li>
+        <li><a href="#">Revendedores</a></li>
+        <li><a href="#">Imprensa</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Suporte</h4>
+      <ul>
+        <li><a href="#">Contato</a></li>
+        <li><a href="#">Manuais</a></li>
+        <li><a href="#">Peças</a></li>
+        <li><a href="#">Localização</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 TRACTORA — Todos os direitos reservados.</p>
+    <div class="social-links">
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Facebook</a>
+    </div>
+  </div>
+</footer>
+
+<!-- GSAP & Lenis via CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<!-- Custom JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
